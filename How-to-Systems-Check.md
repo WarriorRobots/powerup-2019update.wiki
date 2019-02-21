@@ -1,0 +1,11 @@
+- Check for loose wires (especially CAN and 22-gauge wires)
+- Turn on robot
+- Check that talons are yellow blinking
+- Close pneumatic valve (perpendicular to pipe)
+- Connect to robot radio
+- Connect to joysticks (check 3 green lights on driver station)
+- Enable robot, check that compressor runs
+- Test driving with joysticks
+- Test pneumatics (hood and pickup)
+- Test picking up cube
+- Test shooting cube
